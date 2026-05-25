@@ -44,7 +44,7 @@ About me :
 🚀 Enthusiastic about open-source contributions, networking, and learning cutting-edge security practices. <br><br>
 
 📩 Reach me at:  
-<a href="mailto:devashish@gmail.com">devashishsharma5000@gmail.com</a>
+<a href="mailto:devashiisshh@gmail.com">devashiisshh@gmail.com</a>
 
 <br><br>
 
